@@ -1,4 +1,4 @@
-# AI Innovation in Markets and Governance: website
+# AI and Tech Policy @ UChicago: website
 
 Jekyll (al-folio) site for the University of Chicago AI and tech policy research area.
 

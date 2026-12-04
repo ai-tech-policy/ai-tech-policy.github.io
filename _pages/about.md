@@ -3,7 +3,7 @@ layout: about
 title: About
 permalink: /
 subtitle:
-description: AI Innovation in Markets and Governance - AI and technology policy research at the University of Chicago
+description: AI and technology policy research at the University of Chicago
 
 profile:
 
@@ -13,13 +13,13 @@ selected_papers: false
 social: false
 ---
 
-# AI Innovation in Markets and Governance
+# AI and Tech Policy @ UChicago
 
-AI Innovation in Markets and Governance is the University of Chicago's research area on AI and technology policy. We take a problem-first approach: we start from concrete governance challenges, such as how data flows, how platforms moderate speech, and how consumers are protected, rather than from AI itself.
+AI and Tech Policy @ UChicago is the University of Chicago's research group on AI and technology policy. We take a problem-first approach: we start from concrete governance challenges, such as how data flows, how platforms moderate speech, and how consumers are protected, rather than from AI itself.
 
 The group brings together more than twenty faculty from Computer Science, the Law School, the Harris School of Public Policy, the Crown Family School, Sociology, Political Science and Psychology. Legal scholars, social scientists and computer scientists work on the same problems and often write together.
 
-The group has met regularly since Spring 2024 and became one of the University's AI research areas in October 2025.
+The group has met regularly since Spring 2024 and became one of the University's AI research areas in October 2025, under the name AI Innovation in Markets and Governance.
 
 ## Research Themes
 

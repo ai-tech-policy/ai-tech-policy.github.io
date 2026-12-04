@@ -2,7 +2,7 @@
 layout: page
 title: People
 permalink: /people/
-description: People involved in AI Innovation in Markets and Governance
+description: People involved in AI and Tech Policy @ UChicago
 nav: true
 nav_order: 2
 display_categories: [Leadership, Members]

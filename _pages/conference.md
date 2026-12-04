@@ -2,17 +2,17 @@
 layout: page
 title: Conference
 permalink: /conference/
-description: AI Innovation in Markets and Governance Conference, September 18, 2026
+description: AI and Tech Policy Conference, September 18, 2026
 nav: true
 nav_order: 5
 ---
 
-## AI Innovation in Markets and Governance Conference
+## AI and Tech Policy Conference
 
 **Friday, September 18, 2026**<br>
 The Keller Center (Sky Suite), Harris School of Public Policy, University of Chicago
 
-The group's first conference brought scholars from computer science, law, and public policy to campus for a day of working panels on three problems at the center of our agenda: national security, content moderation, and privacy. Each panel paired technical and legal perspectives on the same question and was moderated by two members of the group. [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita), Dean of the Harris School of Public Policy, opened the day.
+The group's first conference, held as the AI Innovation in Markets and Governance Conference, brought scholars from computer science, law, and public policy to campus for a day of working panels on three problems at the center of our agenda: national security, content moderation, and privacy. Each panel paired technical and legal perspectives on the same question and was moderated by two members of the group. [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita), Dean of the Harris School of Public Policy, opened the day.
 
 The talk descriptions below are summaries of the abstracts the speakers submitted.
 
