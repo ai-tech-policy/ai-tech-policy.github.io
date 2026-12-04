@@ -2,7 +2,7 @@
 layout: page
 title: Nick Feamster
 description: Department of Computer Science
-img: assets/img/person.png
+img: assets/img/nick-feamster.jpg
 category: Leadership
 importance: 1
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: Chenhao Tan
 description: Department of Computer Science
-img: assets/img/person.png
+img: assets/img/chenhao-tan.jpg
 category: Faculty
 importance: 10
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: Nicole P. Marwell
 description: Crown Family School of Social Work, Policy, and Practice; Sociology
-img: assets/img/person.png
+img: assets/img/nicole-marwell.jpg
 category: Leadership
 importance: 2
 ---

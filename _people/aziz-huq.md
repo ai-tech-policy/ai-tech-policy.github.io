@@ -2,7 +2,7 @@
 layout: page
 title: Aziz Huq
 description: Law School
-img: assets/img/person.png
+img: assets/img/aziz-huq.jpg
 category: Faculty
 importance: 7
 ---

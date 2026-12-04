@@ -2,7 +2,7 @@
 layout: page
 title: Grant Ho
 description: Department of Computer Science
-img: assets/img/person.png
+img: assets/img/grant-ho.jpg
 category: Faculty
 importance: 6
 ---

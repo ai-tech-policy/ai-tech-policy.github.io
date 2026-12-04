@@ -2,7 +2,7 @@
 layout: page
 title: Bridget Fahey
 description: Law School
-img: assets/img/person.png
+img: assets/img/bridget-fahey.jpg
 category: Faculty
 importance: 4
 ---
