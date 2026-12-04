@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-people",
           title: "People",
-          description: "Faculty involved in AI Innovation in Markets and Governance",
+          description: "People involved in AI Innovation in Markets and Governance",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
@@ -67,7 +67,7 @@ ninja.data = [{
               window.location.href = "/people/julia-lane/";
             },},{id: "people-kemal-badur",
           title: 'Kemal Badur',
-          description: "University of Chicago",
+          description: "Chief Technology Officer and Head of AI Initiatives",
           section: "People",handler: () => {
               window.location.href = "/people/kemal-badur/";
             },},{id: "people-lior-j-strahilevitz",
@@ -107,7 +107,7 @@ ninja.data = [{
               window.location.href = "/projects/1-structural-law-of-data/";
             },},{id: "projects-the-value-of-data",
           title: 'The Value of Data',
-          description: "Theory and systems for valuing and retrieving data",
+          description: "Finding, representing and valuing data",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2-value-of-data/";
             },},{id: "projects-content-moderation-in-generative-ai-products",
@@ -122,7 +122,7 @@ ninja.data = [{
               window.location.href = "/projects/4-privacy-dark-patterns/";
             },},{id: "projects-copyright-protection-for-generative-models",
           title: 'Copyright Protection for Generative Models',
-          description: "A doctrinal framework for copyright and generative AI",
+          description: "A framework for copyright and generative AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5-copyright-generative-models/";
             },},{id: "projects-deep-canvassing-with-conversational-agents",
