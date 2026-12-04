@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-people",
           title: "People",
-          description: "People involved in AI Innovation in Markets and Governance",
+          description: "People involved in AI and Tech Policy @ UChicago",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-conference",
           title: "Conference",
-          description: "AI Innovation in Markets and Governance Conference, September 18, 2026",
+          description: "AI and Tech Policy Conference, September 18, 2026",
           section: "Navigation",
           handler: () => {
             window.location.href = "/conference/";
