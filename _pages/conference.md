@@ -41,6 +41,14 @@ How should speech be governed when content moderation is automated end to end an
 2. Where do the technical realities of automated moderation (error rates, opacity, scale, adversarial evasion) collide with legal and normative expectations about due process, transparency, and free expression?
 3. What governance mechanisms (law, regulation, platform design, or auditing) can keep automated moderation accountable to the individuals it affects?
 
+**Talks**
+
+- **Munmun De Choudhury: from intermediary to interlocutor.** Platforms used to sit between people who produce content and people who consume it. Conversational AI makes the platform a participant in the conversation, so harm lies in the interaction and its context rather than in individual pieces of content: the same response can support one person and hurt another. Moderation therefore has to account for context, relationships and individual vulnerability.
+- **Tanu Mitra: auditing automated moderation.** Many of the harms that matter are covert: they contain no toxic words, so classifiers miss them. Catching them takes systematic audits (external, internal, collaborative and longitudinal), together with the human fact checkers who remain in the loop.
+- **Peter Salib: AI safety regulation as content regulation.** Safety regimes for frontier models regulate what a model says, which makes them a form of content regulation. He argued that the outputs of a language model are not anyone's protected speech, which leaves government more constitutional room to regulate than is often assumed.
+
+The discussion that followed took up how audits can be run without compromising user privacy, and how far First Amendment arguments made by platforms carry over to AI developers.
+
 ### Panel 3: Privacy
 
 - **Sarah Scheffler**, Carnegie Mellon University
@@ -49,3 +57,9 @@ How should speech be governed when content moderation is automated end to end an
 - **Elissa Redmiles**, Georgetown University
 
 Moderators: [Aloni Cohen](/people/aloni-cohen/) and [Lior Strahilevitz](/people/lior-strahilevitz/)
+
+**Talks**
+
+- **Sarah Scheffler: age assurance as an identification system.** Checking a user's age sounds simple, but doing it brings with it a large identification infrastructure, and people's willingness to comply drops sharply as the method becomes more intrusive, from ticking a box to a face scan to uploading a government ID.
+- **Automated license plate readers and what the public will accept.** Survey evidence that people judge surveillance by its use rather than by where it happens, with strong support for serious crimes and missing children and much weaker support for uses such as immigration enforcement, parking, or monitoring protests. The proposed remedy was a conventional warrant requirement rather than AI-specific law.
+- **Turning surveillance around.** A cautiously optimistic account of how generative AI lowers the cost of scrutinizing the powerful, for example tracking privacy litigation against large technology companies and tracing how state privacy laws borrow from one another, with the caveat that data labeled by language models may not be accurate.
