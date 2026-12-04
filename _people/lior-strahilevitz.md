@@ -4,6 +4,7 @@ title: Lior J. Strahilevitz
 description: Law School
 img: assets/img/lior-strahilevitz.jpg
 category: Leadership
+redirect: https://www.law.uchicago.edu/faculty/strahilevitz
 importance: 4
 ---
 

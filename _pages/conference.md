@@ -25,7 +25,7 @@ Ethan Bueno de Mesquita, Dean, Harris School of Public Policy
 - **Jon Lindsay**, Georgia Tech
 - **V.S. Subrahmanian**, Northwestern University
 
-Moderators: [Ethan Bueno de Mesquita](/people/ethan-bueno-de-mesquita/) and [Grant Ho](/people/grant-ho/)
+Moderators: [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita) and [Grant Ho](https://computerscience.uchicago.edu/people/grant-ho/)
 
 ### Panel 2: AI and Content Moderation
 
@@ -33,7 +33,7 @@ Moderators: [Ethan Bueno de Mesquita](/people/ethan-bueno-de-mesquita/) and [Gra
 - **Tanu Mitra**, University of Washington
 - **Peter Salib**, University of Houston
 
-Moderators: [Marshini Chetty](/people/marshini-chetty/) and [Nick Feamster](/people/nick-feamster/)
+Moderators: [Marshini Chetty](https://www.marshini.net/) and [Nick Feamster](https://feamster.github.io/)
 
 How should speech be governed when content moderation is automated end to end and largely guided by AI? The panel paired a computer-science view of how automated moderation works with a legal view of its governance stakes, around three questions:
 
@@ -56,7 +56,7 @@ The discussion that followed took up how audits can be run without compromising 
 - **Aileen Nielsen**, University of Massachusetts
 - **Elissa Redmiles**, Georgetown University
 
-Moderators: [Aloni Cohen](/people/aloni-cohen/) and [Lior Strahilevitz](/people/lior-strahilevitz/)
+Moderators: [Aloni Cohen](https://computerscience.uchicago.edu/people/aloni-cohen/) and [Lior Strahilevitz](https://www.law.uchicago.edu/faculty/strahilevitz)
 
 **Talks**
 

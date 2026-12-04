@@ -33,10 +33,10 @@ See [Projects](/projects/) and [Publications](/publications/) for the work itsel
 
 ## Leadership
 
-- [Nick Feamster](/people/nick-feamster/) (Computer Science): AI, networks, and online speech
-- [Nicole Marwell](/people/nicole-marwell/) (Crown Family School and Sociology): governance and institutional dynamics
-- [Ethan Bueno de Mesquita](/people/ethan-bueno-de-mesquita/) (Harris School of Public Policy): strategic political behavior and democratic design
-- [Lior Strahilevitz](/people/lior-strahilevitz/) (Law School): privacy, data security, and consumer expectations
+- [Nick Feamster](https://feamster.github.io/) (Computer Science): AI, networks, and online speech
+- [Nicole Marwell](https://crownschool.uchicago.edu/directory/nicole-p-marwell) (Crown Family School and Sociology): governance and institutional dynamics
+- [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita) (Harris School of Public Policy): strategic political behavior and democratic design
+- [Lior Strahilevitz](https://www.law.uchicago.edu/faculty/strahilevitz) (Law School): privacy, data security, and consumer expectations
 
 ## Meetings
 

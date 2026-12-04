@@ -4,6 +4,7 @@ title: Grant Ho
 description: Department of Computer Science
 img: assets/img/grant-ho.jpg
 category: Members
+redirect: https://computerscience.uchicago.edu/people/grant-ho/
 importance: 6
 ---
 

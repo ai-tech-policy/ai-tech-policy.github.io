@@ -1,10 +1,11 @@
 ---
 layout: page
 title: Julia Lane
-description: Data Science Institute
+description: University of Chicago
 img: assets/img/julia-lane.jpg
 category: Members
+redirect: /people/
 importance: 8
 ---
 
-**Affiliation:** Data Science Institute, University of Chicago
+**Affiliation:** University of Chicago

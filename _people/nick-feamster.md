@@ -4,6 +4,7 @@ title: Nick Feamster
 description: Department of Computer Science
 img: assets/img/nick-feamster.jpg
 category: Leadership
+redirect: https://feamster.github.io/
 importance: 1
 ---
 

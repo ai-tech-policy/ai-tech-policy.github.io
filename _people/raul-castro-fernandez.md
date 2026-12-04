@@ -4,6 +4,7 @@ title: Raul Castro Fernandez
 description: Department of Computer Science
 img: assets/img/raul-castro-fernandez.jpg
 category: Members
+redirect: https://computerscience.uchicago.edu/people/raul-castro-fernandez/
 importance: 5
 ---
 

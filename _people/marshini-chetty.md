@@ -4,6 +4,7 @@ title: Marshini Chetty
 description: Department of Computer Science
 img: assets/img/marshini-chetty.jpg
 category: Members
+redirect: https://www.marshini.net/
 importance: 2
 ---
 

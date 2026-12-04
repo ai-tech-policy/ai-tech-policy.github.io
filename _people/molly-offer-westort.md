@@ -4,6 +4,7 @@ title: Molly Offer-Westort
 description: Department of Political Science
 img: assets/img/molly-offer-westort.jpg
 category: Members
+redirect: https://mollyow.github.io/
 importance: 9
 ---
 

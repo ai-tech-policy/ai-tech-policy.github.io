@@ -4,6 +4,7 @@ title: Chenhao Tan
 description: Department of Computer Science
 img: assets/img/chenhao-tan.jpg
 category: Members
+redirect: https://computerscience.uchicago.edu/people/chenhao-tan/
 importance: 10
 ---
 

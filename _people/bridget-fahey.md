@@ -4,6 +4,7 @@ title: Bridget Fahey
 description: Law School
 img: assets/img/bridget-fahey.jpg
 category: Members
+redirect: https://www.law.uchicago.edu/faculty/fahey
 importance: 4
 ---
 
