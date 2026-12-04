@@ -3,7 +3,7 @@ layout: page
 title: Molly Offer-Westort
 description: Department of Political Science
 img: assets/img/molly-offer-westort.jpg
-category: Faculty
+category: Members
 importance: 9
 ---
 

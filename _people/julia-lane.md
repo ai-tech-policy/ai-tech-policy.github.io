@@ -3,7 +3,7 @@ layout: page
 title: Julia Lane
 description: Data Science Institute
 img: assets/img/julia-lane.jpg
-category: Faculty
+category: Members
 importance: 8
 ---
 

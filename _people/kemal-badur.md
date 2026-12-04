@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Kemal Badur
-description: University of Chicago
-img: assets/img/person.png
-category: Faculty
+description: Chief Technology Officer and Head of AI Initiatives
+img: assets/img/kemal-badur.jpg
+category: Members
 importance: 1
 ---
 
-**Affiliation:** University of Chicago
+**Affiliation:** Chief Technology Officer and Head of Artificial Intelligence Initiatives, University of Chicago

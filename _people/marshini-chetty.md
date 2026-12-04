@@ -3,7 +3,7 @@ layout: page
 title: Marshini Chetty
 description: Department of Computer Science
 img: assets/img/marshini-chetty.jpg
-category: Faculty
+category: Members
 importance: 2
 ---
 

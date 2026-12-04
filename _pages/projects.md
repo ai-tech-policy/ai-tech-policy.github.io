@@ -2,10 +2,10 @@
 layout: page
 title: People
 permalink: /people/
-description: Faculty involved in AI Innovation in Markets and Governance
+description: People involved in AI Innovation in Markets and Governance
 nav: true
 nav_order: 2
-display_categories: [Leadership, Faculty]
+display_categories: [Leadership, Members]
 horizontal: false
 ---
 

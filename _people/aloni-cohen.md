@@ -3,7 +3,7 @@ layout: page
 title: Aloni Cohen
 description: Department of Computer Science
 img: assets/img/aloni-cohen.jpg
-category: Faculty
+category: Members
 importance: 3
 ---
 

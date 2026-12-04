@@ -3,7 +3,7 @@ layout: page
 title: Raul Castro Fernandez
 description: Department of Computer Science
 img: assets/img/raul-castro-fernandez.jpg
-category: Faculty
+category: Members
 importance: 5
 ---
 
