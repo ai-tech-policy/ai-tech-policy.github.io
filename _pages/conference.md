@@ -20,26 +20,26 @@ The talk descriptions below are summaries of the abstracts the speakers submitte
 
 ### Panel 1: National Security
 
-<div class="row justify-content-center text-center">
-  <div class="col-6 col-md-3 mb-3">
+<div class="row justify-content-center text-center my-4">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.ece.cmu.edu/directory/bios/bauer-lujo.html"><img src="{{ '/assets/img/speakers/lujo-bauer.jpg' | relative_url }}" alt="Lujo Bauer" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.ece.cmu.edu/directory/bios/bauer-lujo.html"><strong>Lujo Bauer</strong></a></div>
-    <div><small>Carnegie Mellon University</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.ece.cmu.edu/directory/bios/bauer-lujo.html"><strong>Lujo Bauer</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Carnegie Mellon University</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://millercenter.org/experts/ashley-deeks"><img src="{{ '/assets/img/speakers/ashley-deeks.jpg' | relative_url }}" alt="Ashley Deeks" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://millercenter.org/experts/ashley-deeks"><strong>Ashley Deeks</strong></a></div>
-    <div><small>University of Virginia</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://millercenter.org/experts/ashley-deeks"><strong>Ashley Deeks</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>University of Virginia</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.jonrlindsay.com/"><img src="{{ '/assets/img/speakers/jon-lindsay.jpg' | relative_url }}" alt="Jon Lindsay" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.jonrlindsay.com/"><strong>Jon Lindsay</strong></a></div>
-    <div><small>Georgia Tech</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.jonrlindsay.com/"><strong>Jon Lindsay</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Georgia Tech</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html"><img src="{{ '/assets/img/speakers/vs-subrahmanian.jpg' | relative_url }}" alt="V.S. Subrahmanian" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html"><strong>V.S. Subrahmanian</strong></a></div>
-    <div><small>Northwestern University</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html"><strong>V.S. Subrahmanian</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Northwestern University</small></div>
   </div>
 </div>
 
@@ -54,21 +54,21 @@ Moderators: [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/etha
 
 ### Panel 2: AI and Content Moderation
 
-<div class="row justify-content-center text-center">
-  <div class="col-6 col-md-3 mb-3">
+<div class="row justify-content-center text-center my-4">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.cc.gatech.edu/people/munmun-de-choudhury"><img src="{{ '/assets/img/speakers/munmun-de-choudhury.jpg' | relative_url }}" alt="Munmun De Choudhury" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.cc.gatech.edu/people/munmun-de-choudhury"><strong>Munmun De Choudhury</strong></a></div>
-    <div><small>Georgia Tech</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.cc.gatech.edu/people/munmun-de-choudhury"><strong>Munmun De Choudhury</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Georgia Tech</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://faculty.washington.edu/tmitra/"><img src="{{ '/assets/img/speakers/tanu-mitra.jpg' | relative_url }}" alt="Tanu Mitra" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://faculty.washington.edu/tmitra/"><strong>Tanu Mitra</strong></a></div>
-    <div><small>University of Washington</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://faculty.washington.edu/tmitra/"><strong>Tanu Mitra</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>University of Washington</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.law.uh.edu/faculty/main.asp?PID=6428"><img src="{{ '/assets/img/speakers/peter-salib.jpg' | relative_url }}" alt="Peter Salib" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.law.uh.edu/faculty/main.asp?PID=6428"><strong>Peter Salib</strong></a></div>
-    <div><small>University of Houston</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.law.uh.edu/faculty/main.asp?PID=6428"><strong>Peter Salib</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>University of Houston</small></div>
   </div>
 </div>
 
@@ -88,26 +88,26 @@ How should speech be governed when content moderation is automated end to end an
 
 ### Panel 3: Privacy
 
-<div class="row justify-content-center text-center">
-  <div class="col-6 col-md-3 mb-3">
+<div class="row justify-content-center text-center my-4">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.sarahscheffler.net/"><img src="{{ '/assets/img/speakers/sarah-scheffler.jpg' | relative_url }}" alt="Sarah Scheffler" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.sarahscheffler.net/"><strong>Sarah Scheffler</strong></a></div>
-    <div><small>Carnegie Mellon University</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.sarahscheffler.net/"><strong>Sarah Scheffler</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Carnegie Mellon University</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.law.northwestern.edu/faculty/profiles/MatthewKugler/"><img src="{{ '/assets/img/speakers/matthew-kugler.jpg' | relative_url }}" alt="Matthew Kugler" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.law.northwestern.edu/faculty/profiles/MatthewKugler/"><strong>Matthew Kugler</strong></a></div>
-    <div><small>Northwestern University</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.law.northwestern.edu/faculty/profiles/MatthewKugler/"><strong>Matthew Kugler</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Northwestern University</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://www.umassd.edu/directory/anielsen/"><img src="{{ '/assets/img/speakers/aileen-nielsen.jpg' | relative_url }}" alt="Aileen Nielsen" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://www.umassd.edu/directory/anielsen/"><strong>Aileen Nielsen</strong></a></div>
-    <div><small>University of Massachusetts</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://www.umassd.edu/directory/anielsen/"><strong>Aileen Nielsen</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>University of Massachusetts</small></div>
   </div>
-  <div class="col-6 col-md-3 mb-3">
+  <div class="col-6 col-md-3 mb-4 px-3">
     <a href="https://elissaredmiles.com/"><img src="{{ '/assets/img/speakers/elissa-redmiles.jpg' | relative_url }}" alt="Elissa Redmiles" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
-    <div class="mt-2"><a href="https://elissaredmiles.com/"><strong>Elissa Redmiles</strong></a></div>
-    <div><small>Georgetown University</small></div>
+    <div class="mt-3" style="line-height: 1.3;"><a href="https://elissaredmiles.com/"><strong>Elissa Redmiles</strong></a></div>
+    <div class="mt-1" style="line-height: 1.3;"><small>Georgetown University</small></div>
   </div>
 </div>
 
