@@ -1,6 +1,6 @@
 # AI Innovation in Markets and Governance: website
 
-Jekyll (al-folio) site for the University of Chicago AI and tech policy research area, modelled on netml.io.
+Jekyll (al-folio) site for the University of Chicago AI and tech policy research area.
 
 - `_pages/about.md`: home page
 - `_people/`: one file per person (categories: Leadership, Faculty)
