@@ -145,7 +145,7 @@ collections:
     output: true
     permalink: /:collection/:title/
   people:
-    output: true
+    output: false
     permalink: /:collection/:title/
   datasets:
     output: true

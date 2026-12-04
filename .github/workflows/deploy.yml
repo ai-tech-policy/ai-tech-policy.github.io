@@ -60,6 +60,11 @@ on:
 permissions:
   contents: write
 
+# Only the newest push deploys; older queued runs must not overwrite it.
+concurrency:
+  group: deploy-site
+  cancel-in-progress: true
+
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images

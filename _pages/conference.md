@@ -12,26 +12,65 @@ nav_order: 5
 **Friday, September 18, 2026**<br>
 The Keller Center (Sky Suite), Harris School of Public Policy, University of Chicago
 
-The group's first conference brought scholars from computer science, law, and public policy to campus for a day of working panels on three problems at the center of our agenda: national security, content moderation, and privacy. Each panel paired technical and legal perspectives on the same question and was moderated by two members of the group.
+The group's first conference brought scholars from computer science, law, and public policy to campus for a day of working panels on three problems at the center of our agenda: national security, content moderation, and privacy. Each panel paired technical and legal perspectives on the same question and was moderated by two members of the group. [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita), Dean of the Harris School of Public Policy, opened the day.
 
-### Welcome
+The talk descriptions below are summaries of the abstracts the speakers submitted.
 
-Ethan Bueno de Mesquita, Dean, Harris School of Public Policy
+---
 
 ### Panel 1: National Security
 
-- **Lujo Bauer**, Carnegie Mellon University
-- **Ashley Deeks**, University of Virginia
-- **Jon Lindsay**, Georgia Tech
-- **V.S. Subrahmanian**, Northwestern University
+<div class="row justify-content-center text-center">
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.ece.cmu.edu/directory/bios/bauer-lujo.html"><img src="{{ '/assets/img/speakers/lujo-bauer.jpg' | relative_url }}" alt="Lujo Bauer" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.ece.cmu.edu/directory/bios/bauer-lujo.html"><strong>Lujo Bauer</strong></a></div>
+    <div><small>Carnegie Mellon University</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://millercenter.org/experts/ashley-deeks"><img src="{{ '/assets/img/speakers/ashley-deeks.jpg' | relative_url }}" alt="Ashley Deeks" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://millercenter.org/experts/ashley-deeks"><strong>Ashley Deeks</strong></a></div>
+    <div><small>University of Virginia</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.jonrlindsay.com/"><img src="{{ '/assets/img/speakers/jon-lindsay.jpg' | relative_url }}" alt="Jon Lindsay" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.jonrlindsay.com/"><strong>Jon Lindsay</strong></a></div>
+    <div><small>Georgia Tech</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html"><img src="{{ '/assets/img/speakers/vs-subrahmanian.jpg' | relative_url }}" alt="V.S. Subrahmanian" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/subrahmanian-vs.html"><strong>V.S. Subrahmanian</strong></a></div>
+    <div><small>Northwestern University</small></div>
+  </div>
+</div>
 
 Moderators: [Ethan Bueno de Mesquita](https://harris.uchicago.edu/directory/ethan-bueno-de-mesquita) and [Grant Ho](https://computerscience.uchicago.edu/people/grant-ho/)
 
+- **Lujo Bauer, "Defending the Internet with Cyber Autonomy."** Attackers are already automating their attacks with AI, and AI agents can themselves cause security incidents. Bauer asked what offense and defense look like in an era of AI automation, argued that there is good reason to expect AI to eventually help defenders as much as attackers, and laid out the open questions that have to be answered to get there.
+- **Ashley Deeks, "National Security Parallelisms."** AI labs and other technology companies now make decisions with large consequences for national security, yet they sit outside the constitutional system of checks and balances. Deeks drew parallels between how the labs and the executive branch behave (claims of exceptionalism, secrecy, choosing allies, resisting congressional regulation) and considered what that overlap means for domestic AI regulation and for engagement with China.
+- **Jon Lindsay, "Military Automation, Human Judgment, and the Calculus of Risk."** Automation in war has a long history, from landmines to guided missiles. Powerful AI models and drones are changing the cost and risk calculations around the use of force, but they do not remove the need for human judgment: strategic judgment about whether and how to automate, and legal judgment about legitimacy and accountability.
+- **V.S. Subrahmanian, "AI, National Security, and Governance: Three Vignettes."** Advances in three areas (the creation, detection and spread of deepfakes; the shape of future covert influence campaigns; and autonomous malware generation), with remarks on the risks and benefits of the regulations proposed for each.
+
+---
+
 ### Panel 2: AI and Content Moderation
 
-- **Munmun De Choudhury**, Georgia Tech
-- **Tanu Mitra**, University of Washington
-- **Peter Salib**, University of Houston
+<div class="row justify-content-center text-center">
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.cc.gatech.edu/people/munmun-de-choudhury"><img src="{{ '/assets/img/speakers/munmun-de-choudhury.jpg' | relative_url }}" alt="Munmun De Choudhury" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.cc.gatech.edu/people/munmun-de-choudhury"><strong>Munmun De Choudhury</strong></a></div>
+    <div><small>Georgia Tech</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://faculty.washington.edu/tmitra/"><img src="{{ '/assets/img/speakers/tanu-mitra.jpg' | relative_url }}" alt="Tanu Mitra" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://faculty.washington.edu/tmitra/"><strong>Tanu Mitra</strong></a></div>
+    <div><small>University of Washington</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.law.uh.edu/faculty/main.asp?PID=6428"><img src="{{ '/assets/img/speakers/peter-salib.jpg' | relative_url }}" alt="Peter Salib" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.law.uh.edu/faculty/main.asp?PID=6428"><strong>Peter Salib</strong></a></div>
+    <div><small>University of Houston</small></div>
+  </div>
+</div>
 
 Moderators: [Marshini Chetty](https://www.marshini.net/) and [Nick Feamster](https://feamster.github.io/)
 
@@ -41,25 +80,40 @@ How should speech be governed when content moderation is automated end to end an
 2. Where do the technical realities of automated moderation (error rates, opacity, scale, adversarial evasion) collide with legal and normative expectations about due process, transparency, and free expression?
 3. What governance mechanisms (law, regulation, platform design, or auditing) can keep automated moderation accountable to the individuals it affects?
 
-**Talks**
+- **Munmun De Choudhury.** Content moderation has traditionally treated governance as a matter of finding and acting on harmful content. Research on social media and mental health shows that many consequences for well-being do not sit in individual pieces of content; they emerge through interactions, relationships, patterns of engagement and individual vulnerability. Conversational AI adds a new challenge, because platforms now enable interactions between people and AI. Drawing on research on language models in mental health settings, De Choudhury discussed what those interactions mean for well-being and agency.
+- **Tanu Mitra, "Perspective on AI and Content Moderation."** A view across the layers of content governance: platform search and recommendation algorithms act as de facto moderators and can be audited from outside; the AI systems that now moderate and generate speech can be audited too, which has uncovered covert harms that carry no overtly toxic language; and moderation still rests on human fact-checkers, whose work generative AI might support.
+- **Peter Salib.** Frontier AI raises large-scale harms that are not best understood as communicative, such as research toward bioweapons, cyberattacks, or harmful autonomous action, all carried out through words. Regulation aimed at those risks will therefore regulate what AI systems are permitted to output. Salib argued that such rules are not subject to the strictest First Amendment scrutiny, because AI outputs are not the speech of any person who holds First Amendment rights.
 
-- **Munmun De Choudhury: from intermediary to interlocutor.** Platforms used to sit between people who produce content and people who consume it. Conversational AI makes the platform a participant in the conversation, so harm lies in the interaction and its context rather than in individual pieces of content: the same response can support one person and hurt another. Moderation therefore has to account for context, relationships and individual vulnerability.
-- **Tanu Mitra: auditing automated moderation.** Many of the harms that matter are covert: they contain no toxic words, so classifiers miss them. Catching them takes systematic audits (external, internal, collaborative and longitudinal), together with the human fact checkers who remain in the loop.
-- **Peter Salib: AI safety regulation as content regulation.** Safety regimes for frontier models regulate what a model says, which makes them a form of content regulation. He argued that the outputs of a language model are not anyone's protected speech, which leaves government more constitutional room to regulate than is often assumed.
-
-The discussion that followed took up how audits can be run without compromising user privacy, and how far First Amendment arguments made by platforms carry over to AI developers.
+---
 
 ### Panel 3: Privacy
 
-- **Sarah Scheffler**, Carnegie Mellon University
-- **Matthew Kugler**, Northwestern University
-- **Aileen Nielsen**, University of Massachusetts
-- **Elissa Redmiles**, Georgetown University
+<div class="row justify-content-center text-center">
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.sarahscheffler.net/"><img src="{{ '/assets/img/speakers/sarah-scheffler.jpg' | relative_url }}" alt="Sarah Scheffler" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.sarahscheffler.net/"><strong>Sarah Scheffler</strong></a></div>
+    <div><small>Carnegie Mellon University</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.law.northwestern.edu/faculty/profiles/MatthewKugler/"><img src="{{ '/assets/img/speakers/matthew-kugler.jpg' | relative_url }}" alt="Matthew Kugler" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.law.northwestern.edu/faculty/profiles/MatthewKugler/"><strong>Matthew Kugler</strong></a></div>
+    <div><small>Northwestern University</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://www.umassd.edu/directory/anielsen/"><img src="{{ '/assets/img/speakers/aileen-nielsen.jpg' | relative_url }}" alt="Aileen Nielsen" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://www.umassd.edu/directory/anielsen/"><strong>Aileen Nielsen</strong></a></div>
+    <div><small>University of Massachusetts</small></div>
+  </div>
+  <div class="col-6 col-md-3 mb-3">
+    <a href="https://elissaredmiles.com/"><img src="{{ '/assets/img/speakers/elissa-redmiles.jpg' | relative_url }}" alt="Elissa Redmiles" class="img-fluid rounded z-depth-1" style="width: 150px; height: 150px; object-fit: cover;"></a>
+    <div class="mt-2"><a href="https://elissaredmiles.com/"><strong>Elissa Redmiles</strong></a></div>
+    <div><small>Georgetown University</small></div>
+  </div>
+</div>
 
 Moderators: [Aloni Cohen](https://computerscience.uchicago.edu/people/aloni-cohen/) and [Lior Strahilevitz](https://www.law.uchicago.edu/faculty/strahilevitz)
 
-**Talks**
-
-- **Sarah Scheffler: age assurance as an identification system.** Checking a user's age sounds simple, but doing it brings with it a large identification infrastructure, and people's willingness to comply drops sharply as the method becomes more intrusive, from ticking a box to a face scan to uploading a government ID.
-- **Automated license plate readers and what the public will accept.** Survey evidence that people judge surveillance by its use rather than by where it happens, with strong support for serious crimes and missing children and much weaker support for uses such as immigration enforcement, parking, or monitoring protests. The proposed remedy was a conventional warrant requirement rather than AI-specific law.
-- **Turning surveillance around.** A cautiously optimistic account of how generative AI lowers the cost of scrutinizing the powerful, for example tracking privacy litigation against large technology companies and tracing how state privacy laws borrow from one another, with the caveat that data labeled by language models may not be accurate.
+- **Sarah Scheffler, "Privacy Meets Online Age and Identity Verification."** Age and identity verification is hard because it sits at the meeting point of several already difficult problems: web privacy, biometrics, behavioral analysis, AI, legal compliance and surveillance. Scheffler toured recent studies of what kinds of privacy are possible and practical in age verification, and of how people react when asked to verify.
+- **Matthew Kugler, "Flock and the Face: Contextual Privacy and the Governance of AI Surveillance."** Public reaction to automated license plate readers follows the pattern seen for facial recognition: acceptance depends on purpose. It is high for finding missing children and investigating violent crime, and low for routine enforcement or monitoring protests. The backlash is therefore not a categorical rejection of surveillance technology. The question is whether government can credibly commit to limiting its use, and which legal or technical tools would help it do so.
+- **Aileen Nielsen, "AI's Informational Capacities, Privacy Law, and Privacy Attitudes."** Supposing AI makes information easier to assemble and interpret, Nielsen took up two questions: how privacy law will judge such uses of AI, and how those uses may in turn change our judgments about privacy itself.
+- **Elissa Redmiles, "Defending in Depth against AI Sexual Abuse."** Generative AI makes it easy to create synthetic nonconsensual intimate imagery of real people. The harm comes from the content being identifiable rather than from its being fake, a principle that underlies the federal TAKE IT DOWN Act. Yet there is no validated way to apply a legal standard of "identifiable" in computational systems at scale, and Redmiles described this and other sociotechnical challenges in defending against such abuse.
