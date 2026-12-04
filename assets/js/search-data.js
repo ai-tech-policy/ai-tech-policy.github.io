@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-conference",
+          title: "Conference",
+          description: "AI Innovation in Markets and Governance Conference, September 18, 2026",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/conference/";
+          },
         },{id: "people-aloni-cohen",
           title: 'Aloni Cohen',
           description: "Department of Computer Science",
@@ -62,7 +69,7 @@ ninja.data = [{
               window.location.href = "/people/grant-ho/";
             },},{id: "people-julia-lane",
           title: 'Julia Lane',
-          description: "Data Science Institute",
+          description: "University of Chicago",
           section: "People",handler: () => {
               window.location.href = "/people/julia-lane/";
             },},{id: "people-kemal-badur",
@@ -107,7 +114,7 @@ ninja.data = [{
               window.location.href = "/projects/1-structural-law-of-data/";
             },},{id: "projects-the-value-of-data",
           title: 'The Value of Data',
-          description: "Theory and systems for valuing and retrieving data",
+          description: "Finding, representing and valuing data",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2-value-of-data/";
             },},{id: "projects-content-moderation-in-generative-ai-products",
@@ -122,7 +129,7 @@ ninja.data = [{
               window.location.href = "/projects/4-privacy-dark-patterns/";
             },},{id: "projects-copyright-protection-for-generative-models",
           title: 'Copyright Protection for Generative Models',
-          description: "A doctrinal framework for copyright and generative AI",
+          description: "A framework for copyright and generative AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5-copyright-generative-models/";
             },},{id: "projects-deep-canvassing-with-conversational-agents",
