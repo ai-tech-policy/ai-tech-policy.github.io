@@ -60,14 +60,9 @@ ninja.data = [{
           description: "Department of Computer Science",
           section: "People",handler: () => {
               window.location.href = "/people/grant-ho/";
-            },},{id: "people-jacob-leshno",
-          title: 'Jacob Leshno',
-          description: "Booth School of Business",
-          section: "People",handler: () => {
-              window.location.href = "/people/jacob-leshno/";
             },},{id: "people-julia-lane",
           title: 'Julia Lane',
-          description: "University of Chicago",
+          description: "Data Science Institute",
           section: "People",handler: () => {
               window.location.href = "/people/julia-lane/";
             },},{id: "people-kemal-badur",
