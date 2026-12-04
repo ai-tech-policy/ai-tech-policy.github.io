@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-conference",
+          title: "Conference",
+          description: "AI Innovation in Markets and Governance Conference, September 18, 2026",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/conference/";
+          },
         },{id: "people-aloni-cohen",
           title: 'Aloni Cohen',
           description: "Department of Computer Science",
